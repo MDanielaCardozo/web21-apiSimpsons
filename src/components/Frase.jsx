@@ -1,13 +1,13 @@
 import { Card } from "react-bootstrap"
 
-const Frase = () => {
+const Frase = ({frase}) => {
   return (
     <div>
-      <img src="" alt="" />
+      <img src={`https://cdn.thesimpsonsapi.com/200${frase.portrait_path}`} alt="Personaje Simpsons" />
       <Card className="text-center">
         <Card.Body>
-            <Card.Title>Frase nombre</Card.Title>
-            <Card.Text>Frase</Card.Text>
+            <Card.Title>{frase.name}</Card.Title>
+            <Card.Text>{frase.phrases}</Card.Text>
         </Card.Body>
       </Card>
     </div>
